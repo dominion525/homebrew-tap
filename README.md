@@ -7,6 +7,7 @@ Homebrew casks for my macOS apps, and formulae for my command-line tools.
 ```
 brew install --cask dominion525/tap/atme
 brew install --cask dominion525/tap/blip-cursor
+brew install dominion525/tap/ccstatusline-rust
 brew install dominion525/tap/jetdb
 ```
 
@@ -28,11 +29,13 @@ homebrew/cask, and cask names have to be unique across all of them.
 ## Formulae
 
 ```
-jetdb         Read Microsoft Access databases (.mdb/.accdb) from the command-line
-              https://github.com/dominion525/jetdb
+ccstatusline-rust   Customizable status line for Claude Code, a fast Rust port of ccstatusline
+                    https://github.com/dominion525/ccstatusline-rust
+jetdb               Read Microsoft Access databases (.mdb/.accdb) from the command-line
+                    https://github.com/dominion525/jetdb
 ```
 
-The formula installs the binaries built by the release of jetdb, for macOS and Linux, on Apple
+Each formula installs the binaries built by the release of its tool, for macOS and Linux, on Apple
 silicon or arm64 and on Intel.
 
 ## Updating
