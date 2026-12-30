@@ -10,23 +10,23 @@ class CcstatuslineRust < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/dominion525/ccstatusline-rust/releases/download/v0.1.0/ccstatusline-rust-aarch64-apple-darwin.tar.xz"
-      sha256 "c9f4ff7caf5b51d83906560cf0ff9fe8a9dbe3c5aeaa7474d4217140ee986f36"
+      url "https://github.com/dominion525/ccstatusline-rust/releases/download/v1.0.0/ccstatusline-rust-aarch64-apple-darwin.tar.xz"
+      sha256 "1fc2a39da638fb6296ec82c87dddc60544cf396dac412df323455f607f40e188"
     end
     on_intel do
-      url "https://github.com/dominion525/ccstatusline-rust/releases/download/v0.1.0/ccstatusline-rust-x86_64-apple-darwin.tar.xz"
-      sha256 "c0759ef63a21cafcc34cd2d07953603c25df40143d4ff2be890b5cbf5ffcf0bc"
+      url "https://github.com/dominion525/ccstatusline-rust/releases/download/v1.0.0/ccstatusline-rust-x86_64-apple-darwin.tar.xz"
+      sha256 "a0957a3263c84989b689b1470eddbcbc1b0b0ad5e0f75a7db5a53bf9caebff17"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/dominion525/ccstatusline-rust/releases/download/v0.1.0/ccstatusline-rust-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "a7d763435247d65bd45f4ec9a14a45f1a44bc99b0398aaa7f119c1e5260edb43"
+      url "https://github.com/dominion525/ccstatusline-rust/releases/download/v1.0.0/ccstatusline-rust-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "6ff50ad572faf536ba4be18f8b1242aaeb2209ef64e5af720d31772d2eff878b"
     end
     on_intel do
-      url "https://github.com/dominion525/ccstatusline-rust/releases/download/v0.1.0/ccstatusline-rust-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "e9a0c5332d564a032d1059272dce0bb6a06178af428215ba450115153519daea"
+      url "https://github.com/dominion525/ccstatusline-rust/releases/download/v1.0.0/ccstatusline-rust-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "297c457578b10b1abfb829067ba2499df7efd00443f000710f3cd368d9f83740"
     end
   end
 
